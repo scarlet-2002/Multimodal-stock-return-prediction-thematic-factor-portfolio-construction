@@ -1,0 +1,26 @@
+S&P500 Traditional Factor Data Summary
+Generated at: 2025-12-02 12:22:52
+Number of stocks: 474
+
+Top 20 Stocks Overview:
+   ticker                           company_name    market_cap   pe_ratio  volatility_60d
+0     MMM                             3M Company   90989133824  27.245615        0.278585
+1     AOS                A. O. Smith Corporation    9225431040  17.745283        0.225342
+2     ABT                    Abbott Laboratories  219837366272  15.868090        0.190386
+3    ABBV                            AbbVie Inc.  272876815360  81.386147        0.238541
+4     ACN                          Accenture plc  162819915776  21.515226        0.288844
+5     ADM         Archer-Daniels-Midland Company   28939909120  24.479675        0.292725
+6    ADBE                             Adobe Inc.  137924395008  20.257946        0.276556
+7     ADP        Automatic Data Processing, Inc.  104114085888  25.371670        0.211244
+8     AAP               Advance Auto Parts, Inc.    3167373824  24.064657        0.563677
+9     AES                    The AES Corporation    9987495936   9.226974        0.273804
+10    AFL                     Aflac Incorporated   58307325952  14.325887        0.168314
+11      A             Agilent Technologies, Inc.   42482540544  32.861843        0.237135
+12    APD       Air Products and Chemicals, Inc.   57247985664  24.064657        0.286270
+13   AKAM              Akamai Technologies, Inc.   12464483328  25.407623        0.456790
+14    ALB                  Albemarle Corporation   15069404160  24.064657        0.678994
+15    ARE  Alexandria Real Estate Equities, Inc.    9242684416  24.064657        0.595120
+16   ALGN                 Align Technology, Inc.   10738130944  28.709303        0.356367
+17   ALLE                           Allegion plc   14123005952  22.243902        0.188508
+18    LNT             Alliant Energy Corporation   17231595520  21.080189        0.141974
+19    ALL               The Allstate Corporation   55399362560   6.814911        0.211248
